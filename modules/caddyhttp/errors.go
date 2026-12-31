@@ -92,7 +92,7 @@ func randString(n int, sameCase bool) string {
 	if n <= 0 {
 		return ""
 	}
-	dict := []byte("abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRTUVWXY23456789")
+	dict := []byte("abcdefghijklmnopqrstuvwxyzABCDEFGHJKLMNPQRTUVWXY23456789")
 	if sameCase {
 		dict = []byte("abcdefghijkmnpqrstuvwxyz23456789")
 	}
